@@ -1,0 +1,379 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 3.5.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: YeXt6EMpGKzCUtNvHh38A9RRQPglklyOO0giT6e9yuY=
+
+Name: assets/1.png
+SHA-256-Digest: 3QzHrfCNC79po94TuuimyNui+ICUCVf6rGfbmF6vw5M=
+
+Name: assets/13.png
+SHA-256-Digest: p9AC59V7CRPMZRr4rtXqfe82DEE+TOPSmJWRKGfc2VE=
+
+Name: assets/B7.png
+SHA-256-Digest: QwvaaVnBK1kUNx0OBZJGVp26jeD/7wqjCg9cb20rITk=
+
+Name: assets/C9.png
+SHA-256-Digest: x1R/Qe5jr6xlTSGOp9W0SLb11jknR/vHJSwIM0xz6m4=
+
+Name: assets/Metrial170.png
+SHA-256-Digest: ib9R3sr/mUDMTTOUDQNOKkM8eZleVqa+u+MFPtptEY0=
+
+Name: assets/Metrial351.png
+SHA-256-Digest: yBhrxSWErt93BmRaHb2pDFEhAql8xbsFug2cKQe8yLY=
+
+Name: assets/Metrial488.png
+SHA-256-Digest: lxsqoUP8Yy2YjjXZp0WntJ5GF+llQnGvyLcusBzSojg=
+
+Name: assets/Metrial50.png
+SHA-256-Digest: Lh66pJLazO+tdp71AlkJFkaUPuEJUAZuNs67MW0FvtY=
+
+Name: assets/Metrial513.png
+SHA-256-Digest: KXFVPd4/oKUFkeGPIdLxn7nd5yIMQhTBBJaeS0eFlao=
+
+Name: assets/Metrial76.png
+SHA-256-Digest: HLLPb7Y/Y1keer+r+Sr24TSc0S7E1NGT7bJ4Copk2b8=
+
+Name: assets/Type.ttf
+SHA-256-Digest: PUzfJ1IHXSjG6/C6RKYRV+xus4+NsOvcMgWuwFZ2C+U=
+
+Name: assets/airjump.png
+SHA-256-Digest: TIMVsZUYFKI4UzkgsYb4O79qeMzY8H2NhMGUJFcBH5E=
+
+Name: assets/classes0.jar
+SHA-256-Digest: fZ5Q4Q+dX7LNUpmzlhTGiYAL3G0gIvlP0W01bom7RV4=
+
+Name: assets/control.png
+SHA-256-Digest: 40OWGM5bkP/AGXmvJhOGok3Ow+0X53311kx/16bVq58=
+
+Name: assets/crasher.png
+SHA-256-Digest: UD6kmBu7pxKZZT1f4UDRzZPEYGepiMwN2ySZe1PypUI=
+
+Name: assets/fly.png
+SHA-256-Digest: RGP60wnzBf5zsecT+0NI6vQwogDzY2Qbo224OYNMQ3w=
+
+Name: assets/fucker.png
+SHA-256-Digest: dEFAz8ReKFJ1G0kJnduyYGc2HsyO8TYcnSCbHITDOH4=
+
+Name: assets/godmode.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/ic_my_location_black_24dp.png
+SHA-256-Digest: 7NmzF7kowWITlAfbq+vXdu0We8ehoE7R/XiWmc+bYYM=
+
+Name: assets/icon_Combat.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_auxiliary.png
+SHA-256-Digest: 0Hv3ZIlUTs+oAYBMCAk1uljITsYpW2Po0iK9OetXFr4=
+
+Name: assets/icon_dev.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_items.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_kz.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_magic.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_message.png
+SHA-256-Digest: D5g6lwoc44ZLQlfSpIeU50eK2VI0lh+BLWH+A1hxN9k=
+
+Name: assets/icon_move.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_setting.png
+SHA-256-Digest: R5AkahkVvglfAei8IT2+pEtoNntLa+1hNcYecTkh+/Q=
+
+Name: assets/icon_stting.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_tp.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/icon_world.png
+SHA-256-Digest: PFfabPJ7jNw37o8u3cYI5G6q8k5vNeHx1l0H0YIeSKc=
+
+Name: assets/jetpack.png
+SHA-256-Digest: f1X7k/I+UeYqSg8ExjsNanfNr4mnTuGavIid2t7+9mg=
+
+Name: assets/killaura.png
+SHA-256-Digest: KaqdzBVIbdBBDBPk9rf/uPRFcJe7L2wSZA4tnivbpS8=
+
+Name: assets/lagback.png
+SHA-256-Digest: seSlH+VhgciXVG8HvzKHCad88B+l806RsbnHbCaL/Vs=
+
+Name: assets/launcher.png
+SHA-256-Digest: wAG0xpmXtienIw3gJMewDZbVfthMJLijGeGLAMynbco=
+
+Name: assets/libSecShell32
+SHA-256-Digest: 7DfF/VWz7knJ9iTv/vZ1IRxyeQurJECURIkurfnhRZ0=
+
+Name: assets/meta-data/manifest.mf
+SHA-256-Digest: Js2QqKQD6csem8wpO04W871G7LfouFII5EjNFgpom04=
+
+Name: assets/meta-data/rsa.pub
+SHA-256-Digest: XlGOIfARm5qohe7X/fP9+QQ4J2esEPHRYVnVlofB8Do=
+
+Name: assets/meta-data/rsa.sig
+SHA-256-Digest: 1yksYlLSaKwpoaoP1QhH4eJj3HvwR+OF5uPWj+pR6xs=
+
+Name: assets/mk.png
+SHA-256-Digest: UcKsKSEfhDhH4GtUANz/4M5zUfgZY4uJr7YR4d7gVeQ=
+
+Name: assets/nopacket.png
+SHA-256-Digest: oXzhSpk5iGv7DQGMxmVjLF8qq9UCICUrsQuV/Vungp0=
+
+Name: assets/scaffold.png
+SHA-256-Digest: ERDOA9V+USyORdEyabOeBuuiDbuhJTErpOKqd/32oFY=
+
+Name: assets/speed.png
+SHA-256-Digest: LJXkAgpIZt4R+aiYV4kM95tVOUycHVM8uiTYjWVap0Q=
+
+Name: java/com/MinHack/GUI/BuildConfig.java
+SHA-256-Digest: YcjVV42zTVUk7S5c4WSfW0L17+y4i44OooJf5RVgmZU=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/Combat.java
+SHA-256-Digest: MZYHLg2oiGDn37GyzB+znqAgL/L93l96Kc0uXheUYRc=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/Main.java
+SHA-256-Digest: hph1bQGLxR43s7uJx2YnOG1LSVHmZeSnB+y3wRGd2sU=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/Movement.java
+SHA-256-Digest: ATfMzysg+9mXDQEq775KYM6aKoB0PKPGX5/8c+jcbGQ=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/Pro.java
+SHA-256-Digest: EQrf+8gOdQRIVq8fSozmMtGuAxa4qU35eCIVhk48iyE=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/Render.java
+SHA-256-Digest: 4mGR3sTKF6nRhLSSHTty3GCHb4ENhuYw3WgztB1gSDk=
+
+Name: java/com/MinHack/GUI/Client/ActorGUI/World.java
+SHA-256-Digest: BcFh/4ag29sdkbLbtCrkw+YLVkjUw78ZhPFoiPZhpo8=
+
+Name: java/com/MinHack/GUI/Client/Client.java
+SHA-256-Digest: DjLLLlA4DVBtA8dBdGGaJfjc/wTpZxhnuPwgN3PvKpU=
+
+Name: java/com/MinHack/GUI/Client/ModManager.java
+SHA-256-Digest: yVAHn3Hbh1IQruYbjwMYnWRuXnTG+ZF753Ms/jkZOcI=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/AimBot.java
+SHA-256-Digest: tf4WL0eO9TnrOmLTCRK5ozpajXKIuBtIoENCT6RcQ58=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/AomBot.java
+SHA-256-Digest: 2nH3XSkau4cqugWSGq8TkUCF5mp8+8XAgR5PkR2mdAY=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/AutoClick.java
+SHA-256-Digest: Hb1mgFMrWMIHfbg+BvvrH5FwZH7x9OsNUbPRgLOsIR4=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/HitBox.java
+SHA-256-Digest: enFFlvxP0rtvW+G5inp7O6feqLrCvuE7x6k4mycl3vk=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/KillAura.java
+SHA-256-Digest: 8qpDQpJgjpQr7om85BqBDVn11MoGGJO3YBrauS7xuVw=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/Lockback.java
+SHA-256-Digest: u/tdDkqkDenVlv1QT9V/yYaTwMVavWaHAQme5Z4Ffos=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/Ride.java
+SHA-256-Digest: 3BXhc0rTIJ2Xkk4Ljs8AmMQJ3E6cwYt6YsVqhzFaZCE=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/db.java
+SHA-256-Digest: ZrhHwUP/pY6J/4zgIPy9fnv8W+IdWx4/CVEqQLqyIRM=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/pb.java
+SHA-256-Digest: b7Qf+fJCaHxB8yx1LMVMUu7/3djthXKt9aMFa096oJk=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/surround.java
+SHA-256-Digest: HfzYW6RpEztfemEUJxhFsM5ptl7TF2rJBpwKZyakUWQ=
+
+Name: java/com/MinHack/GUI/Client/Mods/Combat/ty.java
+SHA-256-Digest: ndmGTFqQ3jy9n87zpeL+Js9kTp7yNrFuDbV5bwvDfqo=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/AirJump.java
+SHA-256-Digest: rPXoW6B+ezrEgPQUBj2R8c9sUlfMGPWTuYMvna4KF5w=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/Fly.java
+SHA-256-Digest: dFx4dW3pXWjxQJ3kzkOHqBIsUmtbCRi6ZZzXHT2xL0s=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/JetPack.java
+SHA-256-Digest: xh1u2etd+iGHT/lbC9FxOoU1f6MPm7uNQ0dRxClG+/o=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/NoClip.java
+SHA-256-Digest: 5APru2ln6g14G/JDcT/h7tr4qbrzZgqlBr+Dg+6gv+g=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/Speed.java
+SHA-256-Digest: oSDGXthLcsie0Z5GjXZAp4kIrpnbicJUPoCuERt/7I4=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/cc.java
+SHA-256-Digest: cjjwx3UYyF6iK/yKagKRdoS/4wIlOFMH3sNMGK0mmVM=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/cq.java
+SHA-256-Digest: sCocKyy97OlDaHBtG5aX2EtNAhN0PJK3wYETPj+p4So=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/fjt.java
+SHA-256-Digest: dknlVOD6H+goXkynQSxzPC0sDwE+8TLgQaUD6sKi0fQ=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/fk.java
+SHA-256-Digest: VoZglV7FZPm5AHMqgEQ9GFkiyEvY0AxiGybpDG3bAuI=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/hj.java
+SHA-256-Digest: JXGflVnwG5TTCpNQiAiz/jSFCD9vDKzE6E06s6UuR54=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/hs.java
+SHA-256-Digest: o8hIabG9qLwmgFJIbllJ1khY+RbT6dr8L6HTEJseoV4=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/jump.java
+SHA-256-Digest: BpTcNR6+IWWKuab8IQV9HlivkBrSVr9CNV+C8UE7Lpw=
+
+Name: java/com/MinHack/GUI/Client/Mods/Movement/pq.java
+SHA-256-Digest: G1/9H/vfj2YWLGbS75r2LPmCBFgCL1epLkNdeMxXjzM=
+
+Name: java/com/MinHack/GUI/Client/Mods/Pro/Breaker.java
+SHA-256-Digest: AQqzJVHimmBL73igsDWrRp9e+liuxDMOFHKN2I4YYmk=
+
+Name: java/com/MinHack/GUI/Client/Mods/Pro/InfiniteAura.java
+SHA-256-Digest: vKiVhSaNccdlRkyndWXys7RHXNQ5mdJXzkHtzi1aBbk=
+
+Name: java/com/MinHack/GUI/Client/Mods/Pro/xkht.java
+SHA-256-Digest: RsxgUMpVY5RrX+bLBhs34rfqp9ecuGYSRP23gyhA59g=
+
+Name: java/com/MinHack/GUI/Client/Mods/Pro/ycsd.java
+SHA-256-Digest: aiWAfjNR0mzNGGnLiKyTg9xbtSGJ1Zb4ZJIWHSwaRKM=
+
+Name: java/com/MinHack/GUI/Client/Mods/Render/ESP.java
+SHA-256-Digest: tWYrnigdfR/sByOxK2M7yAF9hfUkhye80eLIVzaChX0=
+
+Name: java/com/MinHack/GUI/Client/Mods/Render/dl.java
+SHA-256-Digest: Sl4sS1Pgqyaip4M7Ov8/pLIiLiN0sgV9QZBOjieZXEg=
+
+Name: java/com/MinHack/GUI/Client/Mods/Render/rcps.java
+SHA-256-Digest: m61CWzzU1xw7rmaRB6qaOhqiKVsdIfuH4yPd0hx08LI=
+
+Name: java/com/MinHack/GUI/Client/Mods/Render/sd.java
+SHA-256-Digest: Jp0RCsHN8PPwD3nE1MQgdnK8S5T2hIbVdtO5PIp2z9k=
+
+Name: java/com/MinHack/GUI/Client/Mods/Shortcut/KillAuraShortcut.java
+SHA-256-Digest: t4hh5M4ulaq30PTjYNGKyUcTUMPsTdNfP4ANCJgFnME=
+
+Name: java/com/MinHack/GUI/Client/Mods/World/Scaffold.java
+SHA-256-Digest: C9et8jphMYiGYUsH3d82YsgtI9BUKkSPXXFSkHTc3j4=
+
+Name: java/com/MinHack/GUI/Client/Mods/World/r1.java
+SHA-256-Digest: sSUzUsOiSppdTRQaPxCWa3uQnLt/nmZfyyU6H0qo2/A=
+
+Name: java/com/MinHack/GUI/Client/Mods/World/r2.java
+SHA-256-Digest: pqiXDHKusNjMkIbaQljqNYVAOA9CJ48bw7pPphoMPns=
+
+Name: java/com/MinHack/GUI/Client/Mods/World/r3.java
+SHA-256-Digest: edkT5Qtz025GAU+ESDT2LRbLBEJ3aIF1TAb1T2gGqLU=
+
+Name: java/com/MinHack/GUI/Client/Mods/World/sj.java
+SHA-256-Digest: taefGOmhkrb/yLg7mwB15uuoENAY0fiJYr2rNN0br0o=
+
+Name: java/com/MinHack/GUI/GUI/ChangeColorText.java
+SHA-256-Digest: WoAQGvdNDaG2JYuY7TbzG0tcpI3d57RjL/5TtujPW40=
+
+Name: java/com/MinHack/GUI/GUI/Func.java
+SHA-256-Digest: uooW2j+Qr8lrMzh5jJl8lgUahTX/Uiyp1sLxwucyXcM=
+
+Name: java/com/MinHack/GUI/GUI/FuncTable.java
+SHA-256-Digest: DXYpttDxuBO/iT1lcy/L36XJsCBMENSiYdK4T4O97og=
+
+Name: java/com/MinHack/GUI/GUI/McTextView.java
+SHA-256-Digest: Qy5BeON3QBjR3VK0mkRmJ2gnOLrEXqjzHi8TAU+Q37g=
+
+Name: java/com/MinHack/GUI/GUI/MoveButton.java
+SHA-256-Digest: tZY1GWXE0dnDizb2allwtaqA8M2hcZAU4gpLN0eITtA=
+
+Name: java/com/MinHack/GUI/GUI/OToast.java
+SHA-256-Digest: oZge9Rnahsz0cGrOkZBHMFkUtcDRIqEE7Cuqts8D2U4=
+
+Name: java/com/MinHack/GUI/GUI/SideLine.java
+SHA-256-Digest: nZbTHZFkw4RzCsTBbEhHb3meDzETUMYD3w5t/+0NY2Y=
+
+Name: java/com/MinHack/GUI/GUI/SideWindow.java
+SHA-256-Digest: g8Yjj3U22iW9/NnuHd6J5kmpeIhJ3zT77CwuSLlmtiY=
+
+Name: java/com/MinHack/GUI/GUI/SuccinctCheckBox.java
+SHA-256-Digest: CNDVKHhoxiVjEtoA3DpyljQODHZ4CnEurvhMbuxSYek=
+
+Name: java/com/MinHack/GUI/GUI/SuccinctSeekBar.java
+SHA-256-Digest: GLqMcJPgVb/9qXwN/b7UkAe+TQUtirX1iZtduymLOto=
+
+Name: java/com/MinHack/GUI/GUI/ToastWindow.java
+SHA-256-Digest: v3bMkXRwZbWR4eXTvVXOJkyEU0LEnbOyy0VvUJZZzsQ=
+
+Name: java/com/MinHack/GUI/GUI/UserDefineScrollView.java
+SHA-256-Digest: j/uIXtvAjZZTcmy31zQyqqqMh64MX1O1LIws0axMPy4=
+
+Name: java/com/MinHack/GUI/GlobalApplication.java
+SHA-256-Digest: 8D3PMEEWHrXZc8tQZdizvwzbn4P23Gexf3+mXaydW18=
+
+Name: java/com/MinHack/GUI/MainActivity.java
+SHA-256-Digest: xXqjephpDxVSrZfyfZCUwjqGrQKtDCpNsgziTlooKVs=
+
+Name: java/com/MinHack/GUI/R.java
+SHA-256-Digest: 2J94wdI2f34cAPTrQ5JqbcEWXhzQGvEn0dKC+FNHrvA=
+
+Name: java/com/MinHack/GUI/Utils/SuccinctAnimation.java
+SHA-256-Digest: 4ET6Ts1Qvw64gdJ4Tlx7++bmqdKSai2c3IJ/TFB2luA=
+
+Name: java/com/MinHack/GUI/callback.java
+SHA-256-Digest: S1n7+2KTyCa+LAl/1JboIVOT36Q4KhtIdLCsdmHcMH0=
+
+Name: java/com/MinHack/GUI/nativej/JNICallBack.java
+SHA-256-Digest: 88lGBZB2UVBoxZtrGqoTtapnHzVAivOd5hMkWXnUDGo=
+
+Name: java/com/SecShell/SecShell/AP.java
+SHA-256-Digest: eiGMPHddLjb6L04yUy9xmsCQYJ84qYTbQikBKpu/7EU=
+
+Name: java/com/SecShell/SecShell/AW.java
+SHA-256-Digest: YF6wWIxJgCWDQa7wCF8gtQ/IvAsCXomsqW2ZlEXELi0=
+
+Name: java/com/SecShell/SecShell/CP.java
+SHA-256-Digest: xnxaup8weclwtTBuX3rQo+IZRMgE21CHh5YOb3s03NU=
+
+Name: java/com/SecShell/SecShell/H.java
+SHA-256-Digest: AZA3/XqyNAFak7rFssCwdXYYBHVgSGeQ3hDDbUwrigE=
+
+Name: java/com/SecShell/SecShell/a.java
+SHA-256-Digest: HscqaazUBi5Z9UZuGx2EZrF8B8aximHA83Dq5V42hYE=
+
+Name: java/com/SecShell/SecShell/b.java
+SHA-256-Digest: dgZN/qrTcE09KKtn9mydtmaiOCijC6BOVSBvwZ1jF2s=
+
+Name: java/com/SecShell/SecShell/c.java
+SHA-256-Digest: JWAaFv2Vjp7+swelaU1jtkqMnq5AmQbNdg7NBXAHVZ8=
+
+Name: java/com/beingyi/encrypt/BYDecoder.java
+SHA-256-Digest: nRAcM2+N5PpGDM2Ja5R5xmN4fq53kj394SRTND/DjfY=
+
+Name: java/com/beingyi/encrypt/StringPool.java
+SHA-256-Digest: NQmtho94VHs0rs44FzOY9Pp72YnOlMyP2kz6CxvBZZ0=
+
+Name: java/load/tencent/lib/HUB/JNICallBack.java
+SHA-256-Digest: 3FmmTgWYKpOpU4UuX0ttdb4KIdnX+jtIu916uZ+IqSE=
+
+Name: java/load/tencent/lib/transfer/JNICallBack.java
+SHA-256-Digest: eQJaLA6DOPCwDjuOQuYZRl0piXDpYQ5F0R0FulK99v4=
+
+Name: lib/arm64-v8a/libSecShell-x86.so
+SHA-256-Digest: Atbgg2WuUmBHq8DKOZYv7nitXJrUUBAgQIzyR3EUvHo=
+
+Name: lib/arm64-v8a/libSecShell.so
+SHA-256-Digest: exhFJJFwSiihhfCU5DK5INPs66azOvbaZ9Eymj/PJKE=
+
+Name: lib/arm64-v8a/libsgcore.so
+SHA-256-Digest: UM6iCW8vc4sDxa+RGN3nfatJtXRei8sHHNsvZtMRNvQ=
+
+Name: lib/arm64-v8a/libweibosdkcored.so
+SHA-256-Digest: thIA4aLPU3oGk1CGm/vJObymXJD9yOSwhoGbCgT5FlM=
+
+Name: 菜鸡开源
+SHA-256-Digest: 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+
